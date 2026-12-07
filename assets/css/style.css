@@ -1,0 +1,63 @@
+:root {
+  --sr-primary: #1f6f4a;
+  --sr-primary-dark: #17553a;
+  --sr-bg: #f4f6f5;
+}
+
+body {
+  background: var(--sr-bg);
+}
+
+.navbar-sr {
+  background: var(--sr-primary);
+}
+.navbar-sr .nav-link {
+  color: rgba(255, 255, 255, .8);
+  border-radius: .375rem;
+}
+.navbar-sr .nav-link:hover,
+.navbar-sr .nav-link.active {
+  color: #fff;
+  background: var(--sr-primary-dark);
+}
+
+.btn-sr {
+  background: var(--sr-primary);
+  border-color: var(--sr-primary);
+  color: #fff;
+}
+.btn-sr:hover {
+  background: var(--sr-primary-dark);
+  border-color: var(--sr-primary-dark);
+  color: #fff;
+}
+
+.card {
+  border: 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .08);
+}
+
+.stat-card .stat-value {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+.stat-card .stat-icon {
+  font-size: 2rem;
+  opacity: .25;
+}
+
+.login-wrap {
+  min-height: 100vh;
+}
+.login-card {
+  max-width: 380px;
+  width: 100%;
+}
+
+.table > :not(caption) > * > * {
+  vertical-align: middle;
+}
+
+.toast-container {
+  z-index: 2000;
+}
